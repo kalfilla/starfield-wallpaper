@@ -94,6 +94,12 @@ Run `npm install` to install the development tools. Use `npm run format` to
 format the JavaScript, `npm run lint` to check block and brace style, or
 `npm run check` to run both checks.
 
+## Publish with GitHub Pages
+
+In the repository settings, set **Pages > Build and deployment > Source** to
+**GitHub Actions**. The workflow builds and publishes `dist` whenever changes
+are pushed to `main`; it can also be started manually from the Actions tab.
+
 ## Wallpaper Engine
 
 Run `.\export-wallpaper-engine.cmd` to build the optimized files and copy them
